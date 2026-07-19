@@ -1,5 +1,7 @@
 # Visual Embeddings Space EDA
-Supplementary code for the bachelor's thesis "Visual Embeddings Space EDA"
+Supplementary code for the bachelor's thesis "Visual Embeddings Space EDA".
+
+Full text and results can be found [here](https://drive.google.com/drive/folders/1d_8SyjoMxY916o5WDjg0llusvb4QisYN?usp=sharing).
 
 ## Project structure
 ```

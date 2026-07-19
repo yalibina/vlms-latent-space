@@ -1,2 +1,2 @@
 # vlms-latent-space
-Supplementary code for the bachelor's thesis
+Supplementary code for the bachelor's thesis "Visual Embeddings Space EDA"
